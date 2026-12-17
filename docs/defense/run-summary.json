@@ -1,0 +1,74 @@
+[
+  {
+    "kernel": "flight-delay-team-13-cpu",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 71.039107946,
+    "events": 12,
+    "sha256": "bf00771956a7d112715cf0a62edce18b13bc79f719fde4b98b52b4978b3c379e"
+  },
+  {
+    "kernel": "flight-delay-team-13-gpu",
+    "device": "GPU",
+    "attempt": "completed",
+    "last_event_s": 14.137955496,
+    "events": 7,
+    "sha256": "0c33dd7de62bebbefe642c3866e08efc0b73724c4241f93b823a61134600113f"
+  },
+  {
+    "kernel": "flight-delay-team-13-bts",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 403.227499273,
+    "events": 31,
+    "sha256": "999cfc940b5ed151e6e536887769bdaa4bb9aec68d07f9535ce7381bd1fd8721"
+  },
+  {
+    "kernel": "flight-delay-team-13-quality",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 292.149410597,
+    "events": 13,
+    "sha256": "3e0662477754bc104b5b04fffcd9d537c09882845d0ecfc1f5e69c460a051a0d"
+  },
+  {
+    "kernel": "flight-delay-team-13-cleaning",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 282.476893021,
+    "events": 12,
+    "sha256": "3841e057199aa0d087ce6de7cab04f681aa3f2662b50429861cf034965e5911f"
+  },
+  {
+    "kernel": "flight-delay-team-13-storage",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 190.596529805,
+    "events": 16,
+    "sha256": "f3c51cacf2a6c00991da815ad65f3e0d2477b3a97c24efbce04706ab997317c6"
+  },
+  {
+    "kernel": "flight-delay-team-13-benchmark",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 355.907537068,
+    "events": 32,
+    "sha256": "41e9ae972e5b6ccfb955e9c5bfac52d3c8611011ed35d03455d4ee5ebb721af0"
+  },
+  {
+    "kernel": "flight-delay-team-13-pipeline",
+    "device": "CPU",
+    "attempt": "failed",
+    "last_event_s": 74.360397284,
+    "events": 67,
+    "sha256": "988a2be2d7d56f379d869f010fb3ce0b142a0a548a9e9427007720df505aa5c6"
+  },
+  {
+    "kernel": "flight-delay-team-13-pipeline",
+    "device": "CPU",
+    "attempt": "completed",
+    "last_event_s": 1955.93616957,
+    "events": 52,
+    "sha256": "02048ca29f9d457411fe5ead2957aca049af9c6b678037a118e70f8e9f1fafc0"
+  }
+]
