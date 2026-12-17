@@ -1,0 +1,11 @@
+{
+  "id": "grobikso/flight-delay-team-13-flights",
+  "title": "Flight Delay Team 13 Flights",
+  "subtitle": "BTS reporting carrier flights for 2023 and 2024, partitioned by year and month",
+  "licenses": [
+    {
+      "name": "unknown"
+    }
+  ],
+  "description": "Source: https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FGJ . US DOT Bureau of Transportation Statistics, Reporting Carrier On-Time Performance. See storage.json for counts and file checksums. Filtering rules: https://github.com/Grobiks/flight-delay-prediction/blob/main/docs/cleaning.md"
+}
