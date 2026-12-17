@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="FlightDefinitions" targetNamespace="https://github.com/Grobiks/flight-delay-prediction">
+  <process id="FlightChoice" name="Выбор рейса с учётом риска опоздания" isExecutable="false">
+    <startEvent id="start" name="Выбор рейса">
+      <outgoing>flow0</outgoing>
+    </startEvent>
+    <userTask id="choose" name="Пассажир выбирает рейс">
+      <incoming>flow0</incoming>
+      <outgoing>flow1</outgoing>
+    </userTask>
+    <serviceTask id="score" name="Рассчитать риск по расписанию">
+      <incoming>flow1</incoming>
+      <outgoing>flow2</outgoing>
+    </serviceTask>
+    <exclusiveGateway id="risk" name="Риск достиг порога?">
+      <incoming>flow2</incoming>
+      <outgoing>flow3</outgoing>
+      <outgoing>flow4</outgoing>
+    </exclusiveGateway>
+    <serviceTask id="warn" name="Показать вероятность и предупреждение">
+      <incoming>flow3</incoming>
+      <outgoing>flow5</outgoing>
+    </serviceTask>
+    <serviceTask id="normal" name="Показать вероятность">
+      <incoming>flow4</incoming>
+      <outgoing>flow6</outgoing>
+    </serviceTask>
+    <exclusiveGateway id="merge" name="">
+      <incoming>flow5</incoming>
+      <incoming>flow6</incoming>
+      <outgoing>flow7</outgoing>
+    </exclusiveGateway>
+    <userTask id="decide" name="Пассажир выбирает подходящий вариант">
+      <incoming>flow7</incoming>
+      <outgoing>flow8</outgoing>
+    </userTask>
+    <endEvent id="end" name="Решение принято">
+      <incoming>flow8</incoming>
+    </endEvent>
+    <sequenceFlow id="flow0" sourceRef="start" targetRef="choose" name=""/>
+    <sequenceFlow id="flow1" sourceRef="choose" targetRef="score" name=""/>
+    <sequenceFlow id="flow2" sourceRef="score" targetRef="risk" name=""/>
+    <sequenceFlow id="flow3" sourceRef="risk" targetRef="warn" name="Да"/>
+    <sequenceFlow id="flow4" sourceRef="risk" targetRef="normal" name="Нет"/>
+    <sequenceFlow id="flow5" sourceRef="warn" targetRef="merge" name=""/>
+    <sequenceFlow id="flow6" sourceRef="normal" targetRef="merge" name=""/>
+    <sequenceFlow id="flow7" sourceRef="merge" targetRef="decide" name=""/>
+    <sequenceFlow id="flow8" sourceRef="decide" targetRef="end" name=""/>
+  </process>
+  <bpmndi:BPMNDiagram id="diagram">
+    <bpmndi:BPMNPlane id="plane" bpmnElement="FlightChoice">
+      <bpmndi:BPMNShape id="shape0" bpmnElement="start"><dc:Bounds x="50" y="175" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape1" bpmnElement="choose"><dc:Bounds x="125" y="153" width="140" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape2" bpmnElement="score"><dc:Bounds x="310" y="153" width="140" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape3" bpmnElement="risk"><dc:Bounds x="510" y="168" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape4" bpmnElement="warn"><dc:Bounds x="635" y="60" width="165" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape5" bpmnElement="normal"><dc:Bounds x="635" y="250" width="165" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape6" bpmnElement="merge"><dc:Bounds x="865" y="168" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape7" bpmnElement="decide"><dc:Bounds x="970" y="153" width="165" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape8" bpmnElement="end"><dc:Bounds x="1190" y="175" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="edge0" bpmnElement="flow0">
+        <di:waypoint x="86" y="193"/>
+        <di:waypoint x="125" y="193"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge1" bpmnElement="flow1">
+        <di:waypoint x="265" y="193"/>
+        <di:waypoint x="310" y="193"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge2" bpmnElement="flow2">
+        <di:waypoint x="450" y="193"/>
+        <di:waypoint x="510" y="193"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge3" bpmnElement="flow3">
+        <di:waypoint x="535" y="168"/>
+        <di:waypoint x="535" y="100"/>
+        <di:waypoint x="635" y="100"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge4" bpmnElement="flow4">
+        <di:waypoint x="535" y="218"/>
+        <di:waypoint x="535" y="290"/>
+        <di:waypoint x="635" y="290"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge5" bpmnElement="flow5">
+        <di:waypoint x="800" y="100"/>
+        <di:waypoint x="890" y="100"/>
+        <di:waypoint x="890" y="168"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge6" bpmnElement="flow6">
+        <di:waypoint x="800" y="290"/>
+        <di:waypoint x="890" y="290"/>
+        <di:waypoint x="890" y="218"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge7" bpmnElement="flow7">
+        <di:waypoint x="915" y="193"/>
+        <di:waypoint x="970" y="193"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge8" bpmnElement="flow8">
+        <di:waypoint x="1135" y="193"/>
+        <di:waypoint x="1190" y="193"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>
