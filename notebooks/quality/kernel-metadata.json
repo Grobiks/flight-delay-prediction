@@ -1,0 +1,15 @@
+{
+  "id": "grobikso/flight-delay-team-13-quality",
+  "title": "Flight Delay Team 13 Quality",
+  "code_file": "profile_bts.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "grobikso/flight-delay-team-13-bts"
+  ]
+}
