@@ -1,0 +1,15 @@
+{
+  "id": "grobikso/flight-delay-team-13-gpu",
+  "title": "Flight Delay Team 13 GPU",
+  "code_file": "check_gpu.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "grobikso/flight-delay-team-13-sample"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
