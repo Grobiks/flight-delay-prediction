@@ -1,0 +1,13 @@
+{
+  "id": "grobikso/flight-delay-team-13-pipeline",
+  "title": "Flight Delay Team 13 Pipeline",
+  "code_file": "run_pipeline.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["grobikso/flight-delay-team-13-bts"]
+}

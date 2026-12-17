@@ -1,0 +1,4 @@
+{"stage": "download", "started": "2026-12-17T18:17:46.560674+00:00", "status": "passed", "source": "bts", "rows": 13926960, "csv_bytes": 6297339126, "zip_bytes": 694112854, "seconds": 1398.582}
+{"stage": "profile", "started": "2026-12-17T18:41:05.143016+00:00", "status": "passed", "missing_labels": 218310, "seconds": 180.59}
+{"stage": "clean", "started": "2026-12-17T18:44:05.733106+00:00", "status": "passed", "missing": {"FlightDate": 0, "DayOfWeek": 0, "Reporting_Airline": 0, "Flight_Number_Reporting_Airline": 1, "OriginAirportID": 0, "DestAirportID": 0, "CRSDepTime": 0, "CRSArrTime": 0, "CRSElapsedTime": 0, "Distance": 0, "ArrDel15": 0, "Cancelled": 0, "Diverted": 0}, "kept": 13708649, "seconds": 198.758}
+{"stage": "store", "started": "2026-12-17T18:47:24.491521+00:00", "status": "passed", "rows": 13708649, "partitions": 24, "row_comparison": "passed", "seconds": 120.543}
