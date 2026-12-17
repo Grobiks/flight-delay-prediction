@@ -1,0 +1,13 @@
+{
+  "id": "grobikso/flight-delay-team-13-bts",
+  "title": "Flight Delay Team 13 BTS",
+  "code_file": "download_bts.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
