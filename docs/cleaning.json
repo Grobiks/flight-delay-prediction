@@ -1,0 +1,1969 @@
+{
+  "input": 13926960,
+  "steps": [
+    {
+      "reason": "cancelled",
+      "removed": 184258,
+      "remaining": 13742702
+    },
+    {
+      "reason": "diverted",
+      "removed": 34051,
+      "remaining": 13708651
+    },
+    {
+      "reason": "unknown_status",
+      "removed": 0,
+      "remaining": 13708651
+    },
+    {
+      "reason": "missing_label",
+      "removed": 1,
+      "remaining": 13708650
+    },
+    {
+      "reason": "invalid_date",
+      "removed": 0,
+      "remaining": 13708650
+    },
+    {
+      "reason": "invalid_time",
+      "removed": 0,
+      "remaining": 13708650
+    },
+    {
+      "reason": "invalid_duration",
+      "removed": 1,
+      "remaining": 13708649
+    },
+    {
+      "reason": "invalid_route",
+      "removed": 0,
+      "remaining": 13708649
+    }
+  ],
+  "kept": 13708649,
+  "months": [
+    {
+      "period": "2023-01",
+      "input": 538837,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 10295,
+          "remaining": 528542
+        },
+        {
+          "reason": "diverted",
+          "removed": 1345,
+          "remaining": 527197
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 527197
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 527197
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 527197
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 527197
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 527197
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 527197
+        }
+      ]
+    },
+    {
+      "period": "2023-02",
+      "input": 502749,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 9019,
+          "remaining": 493730
+        },
+        {
+          "reason": "diverted",
+          "removed": 983,
+          "remaining": 492747
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 492747
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 492747
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 492747
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 492747
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 492747
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 492747
+        }
+      ]
+    },
+    {
+      "period": "2023-03",
+      "input": 580322,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 7406,
+          "remaining": 572916
+        },
+        {
+          "reason": "diverted",
+          "removed": 1383,
+          "remaining": 571533
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 571533
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 571533
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 571533
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 571533
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 1,
+          "remaining": 571532
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 571532
+        }
+      ]
+    },
+    {
+      "period": "2023-04",
+      "input": 561441,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 9589,
+          "remaining": 551852
+        },
+        {
+          "reason": "diverted",
+          "removed": 1603,
+          "remaining": 550249
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 550249
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 550249
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 550249
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 550249
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 550249
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 550249
+        }
+      ]
+    },
+    {
+      "period": "2023-05",
+      "input": 579958,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 3310,
+          "remaining": 576648
+        },
+        {
+          "reason": "diverted",
+          "removed": 1218,
+          "remaining": 575430
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 575430
+        },
+        {
+          "reason": "missing_label",
+          "removed": 1,
+          "remaining": 575429
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 575429
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 575429
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 575429
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 575429
+        }
+      ]
+    },
+    {
+      "period": "2023-06",
+      "input": 577262,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 12219,
+          "remaining": 565043
+        },
+        {
+          "reason": "diverted",
+          "removed": 2239,
+          "remaining": 562804
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 562804
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 562804
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 562804
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 562804
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 562804
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 562804
+        }
+      ]
+    },
+    {
+      "period": "2023-07",
+      "input": 601866,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 14606,
+          "remaining": 587260
+        },
+        {
+          "reason": "diverted",
+          "removed": 2202,
+          "remaining": 585058
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 585058
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 585058
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 585058
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 585058
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 585058
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 585058
+        }
+      ]
+    },
+    {
+      "period": "2023-08",
+      "input": 602987,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 9172,
+          "remaining": 593815
+        },
+        {
+          "reason": "diverted",
+          "removed": 1673,
+          "remaining": 592142
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 592142
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 592142
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 592142
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 592142
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 592142
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 592142
+        }
+      ]
+    },
+    {
+      "period": "2023-09",
+      "input": 569338,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 7058,
+          "remaining": 562280
+        },
+        {
+          "reason": "diverted",
+          "removed": 1393,
+          "remaining": 560887
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 560887
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 560887
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 560887
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 560887
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 560887
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 560887
+        }
+      ]
+    },
+    {
+      "period": "2023-10",
+      "input": 598968,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 2140,
+          "remaining": 596828
+        },
+        {
+          "reason": "diverted",
+          "removed": 825,
+          "remaining": 596003
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 596003
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 596003
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 596003
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 596003
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 596003
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 596003
+        }
+      ]
+    },
+    {
+      "period": "2023-11",
+      "input": 563777,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 819,
+          "remaining": 562958
+        },
+        {
+          "reason": "diverted",
+          "removed": 545,
+          "remaining": 562413
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 562413
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 562413
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 562413
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 562413
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 562413
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 562413
+        }
+      ]
+    },
+    {
+      "period": "2023-12",
+      "input": 570394,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 2310,
+          "remaining": 568084
+        },
+        {
+          "reason": "diverted",
+          "removed": 1143,
+          "remaining": 566941
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 566941
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 566941
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 566941
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 566941
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 566941
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 566941
+        }
+      ]
+    },
+    {
+      "period": "2024-01",
+      "input": 547271,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 20389,
+          "remaining": 526882
+        },
+        {
+          "reason": "diverted",
+          "removed": 1512,
+          "remaining": 525370
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 525370
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 525370
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 525370
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 525370
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 525370
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 525370
+        }
+      ]
+    },
+    {
+      "period": "2024-02",
+      "input": 519221,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 3002,
+          "remaining": 516219
+        },
+        {
+          "reason": "diverted",
+          "removed": 950,
+          "remaining": 515269
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 515269
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 515269
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 515269
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 515269
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 515269
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 515269
+        }
+      ]
+    },
+    {
+      "period": "2024-03",
+      "input": 591767,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 5120,
+          "remaining": 586647
+        },
+        {
+          "reason": "diverted",
+          "removed": 1234,
+          "remaining": 585413
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 585413
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 585413
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 585413
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 585413
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 585413
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 585413
+        }
+      ]
+    },
+    {
+      "period": "2024-04",
+      "input": 582185,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 4035,
+          "remaining": 578150
+        },
+        {
+          "reason": "diverted",
+          "removed": 1235,
+          "remaining": 576915
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 576915
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 576915
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 576915
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 576915
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 576915
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 576915
+        }
+      ]
+    },
+    {
+      "period": "2024-05",
+      "input": 609743,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 8244,
+          "remaining": 601499
+        },
+        {
+          "reason": "diverted",
+          "removed": 2273,
+          "remaining": 599226
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 599226
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 599226
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 599226
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 599226
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 599226
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 599226
+        }
+      ]
+    },
+    {
+      "period": "2024-06",
+      "input": 611132,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 7876,
+          "remaining": 603256
+        },
+        {
+          "reason": "diverted",
+          "removed": 1984,
+          "remaining": 601272
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 601272
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 601272
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 601272
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 601272
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 601272
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 601272
+        }
+      ]
+    },
+    {
+      "period": "2024-07",
+      "input": 634613,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 18372,
+          "remaining": 616241
+        },
+        {
+          "reason": "diverted",
+          "removed": 2303,
+          "remaining": 613938
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 613938
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 613938
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 613938
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 613938
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 613938
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 613938
+        }
+      ]
+    },
+    {
+      "period": "2024-08",
+      "input": 619025,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 12714,
+          "remaining": 606311
+        },
+        {
+          "reason": "diverted",
+          "removed": 2008,
+          "remaining": 604303
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 604303
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 604303
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 604303
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 604303
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 604303
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 604303
+        }
+      ]
+    },
+    {
+      "period": "2024-09",
+      "input": 582622,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 3499,
+          "remaining": 579123
+        },
+        {
+          "reason": "diverted",
+          "removed": 861,
+          "remaining": 578262
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 578262
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 578262
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 578262
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 578262
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 578262
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 578262
+        }
+      ]
+    },
+    {
+      "period": "2024-10",
+      "input": 615497,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 6284,
+          "remaining": 609213
+        },
+        {
+          "reason": "diverted",
+          "removed": 699,
+          "remaining": 608514
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 608514
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 608514
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 608514
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 608514
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 608514
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 608514
+        }
+      ]
+    },
+    {
+      "period": "2024-11",
+      "input": 575404,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 2629,
+          "remaining": 572775
+        },
+        {
+          "reason": "diverted",
+          "removed": 842,
+          "remaining": 571933
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 571933
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 571933
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 571933
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 571933
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 571933
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 571933
+        }
+      ]
+    },
+    {
+      "period": "2024-12",
+      "input": 590581,
+      "steps": [
+        {
+          "reason": "cancelled",
+          "removed": 4151,
+          "remaining": 586430
+        },
+        {
+          "reason": "diverted",
+          "removed": 1598,
+          "remaining": 584832
+        },
+        {
+          "reason": "unknown_status",
+          "removed": 0,
+          "remaining": 584832
+        },
+        {
+          "reason": "missing_label",
+          "removed": 0,
+          "remaining": 584832
+        },
+        {
+          "reason": "invalid_date",
+          "removed": 0,
+          "remaining": 584832
+        },
+        {
+          "reason": "invalid_time",
+          "removed": 0,
+          "remaining": 584832
+        },
+        {
+          "reason": "invalid_duration",
+          "removed": 0,
+          "remaining": 584832
+        },
+        {
+          "reason": "invalid_route",
+          "removed": 0,
+          "remaining": 584832
+        }
+      ]
+    }
+  ],
+  "status_counts": [
+    {
+      "period": "2023-01",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 10295
+    },
+    {
+      "period": "2023-01",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1345
+    },
+    {
+      "period": "2023-01",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 410484
+    },
+    {
+      "period": "2023-01",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 116713
+    },
+    {
+      "period": "2023-02",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 9019
+    },
+    {
+      "period": "2023-02",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 983
+    },
+    {
+      "period": "2023-02",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 399778
+    },
+    {
+      "period": "2023-02",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 92969
+    },
+    {
+      "period": "2023-03",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 7406
+    },
+    {
+      "period": "2023-03",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1383
+    },
+    {
+      "period": "2023-03",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "invalid_duration",
+      "count": 1
+    },
+    {
+      "period": "2023-03",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 435489
+    },
+    {
+      "period": "2023-03",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 136043
+    },
+    {
+      "period": "2023-04",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 9589
+    },
+    {
+      "period": "2023-04",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1603
+    },
+    {
+      "period": "2023-04",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 424367
+    },
+    {
+      "period": "2023-04",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 125882
+    },
+    {
+      "period": "2023-05",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 3310
+    },
+    {
+      "period": "2023-05",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1218
+    },
+    {
+      "period": "2023-05",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 471310
+    },
+    {
+      "period": "2023-05",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 104119
+    },
+    {
+      "period": "2023-05",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "missing_label",
+      "count": 1
+    },
+    {
+      "period": "2023-06",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 12219
+    },
+    {
+      "period": "2023-06",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 2239
+    },
+    {
+      "period": "2023-06",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 410536
+    },
+    {
+      "period": "2023-06",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 152268
+    },
+    {
+      "period": "2023-07",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 14606
+    },
+    {
+      "period": "2023-07",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 2202
+    },
+    {
+      "period": "2023-07",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 417978
+    },
+    {
+      "period": "2023-07",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 167080
+    },
+    {
+      "period": "2023-08",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 9172
+    },
+    {
+      "period": "2023-08",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1673
+    },
+    {
+      "period": "2023-08",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 463703
+    },
+    {
+      "period": "2023-08",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 128439
+    },
+    {
+      "period": "2023-09",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 7058
+    },
+    {
+      "period": "2023-09",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1393
+    },
+    {
+      "period": "2023-09",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 456188
+    },
+    {
+      "period": "2023-09",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 104699
+    },
+    {
+      "period": "2023-10",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 2140
+    },
+    {
+      "period": "2023-10",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 825
+    },
+    {
+      "period": "2023-10",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 503018
+    },
+    {
+      "period": "2023-10",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 92985
+    },
+    {
+      "period": "2023-11",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 819
+    },
+    {
+      "period": "2023-11",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 545
+    },
+    {
+      "period": "2023-11",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 486065
+    },
+    {
+      "period": "2023-11",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 76348
+    },
+    {
+      "period": "2023-12",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 2310
+    },
+    {
+      "period": "2023-12",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1143
+    },
+    {
+      "period": "2023-12",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 477788
+    },
+    {
+      "period": "2023-12",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 89153
+    },
+    {
+      "period": "2024-01",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 20389
+    },
+    {
+      "period": "2024-01",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1512
+    },
+    {
+      "period": "2024-01",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 398960
+    },
+    {
+      "period": "2024-01",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 126410
+    },
+    {
+      "period": "2024-02",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 3002
+    },
+    {
+      "period": "2024-02",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 950
+    },
+    {
+      "period": "2024-02",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 433233
+    },
+    {
+      "period": "2024-02",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 82036
+    },
+    {
+      "period": "2024-03",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 5120
+    },
+    {
+      "period": "2024-03",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1234
+    },
+    {
+      "period": "2024-03",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 463381
+    },
+    {
+      "period": "2024-03",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 122032
+    },
+    {
+      "period": "2024-04",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 4035
+    },
+    {
+      "period": "2024-04",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1235
+    },
+    {
+      "period": "2024-04",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 466967
+    },
+    {
+      "period": "2024-04",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 109948
+    },
+    {
+      "period": "2024-05",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 8244
+    },
+    {
+      "period": "2024-05",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 2273
+    },
+    {
+      "period": "2024-05",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 440950
+    },
+    {
+      "period": "2024-05",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 158276
+    },
+    {
+      "period": "2024-06",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 7876
+    },
+    {
+      "period": "2024-06",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1984
+    },
+    {
+      "period": "2024-06",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 451327
+    },
+    {
+      "period": "2024-06",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 149945
+    },
+    {
+      "period": "2024-07",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 18372
+    },
+    {
+      "period": "2024-07",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 2303
+    },
+    {
+      "period": "2024-07",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 432073
+    },
+    {
+      "period": "2024-07",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 181865
+    },
+    {
+      "period": "2024-08",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 12714
+    },
+    {
+      "period": "2024-08",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 2008
+    },
+    {
+      "period": "2024-08",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 462491
+    },
+    {
+      "period": "2024-08",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 141812
+    },
+    {
+      "period": "2024-09",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 3499
+    },
+    {
+      "period": "2024-09",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 861
+    },
+    {
+      "period": "2024-09",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 488584
+    },
+    {
+      "period": "2024-09",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 89678
+    },
+    {
+      "period": "2024-10",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 6284
+    },
+    {
+      "period": "2024-10",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 699
+    },
+    {
+      "period": "2024-10",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 528171
+    },
+    {
+      "period": "2024-10",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 80343
+    },
+    {
+      "period": "2024-11",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 2629
+    },
+    {
+      "period": "2024-11",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 842
+    },
+    {
+      "period": "2024-11",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 488033
+    },
+    {
+      "period": "2024-11",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 83900
+    },
+    {
+      "period": "2024-12",
+      "Cancelled": 1,
+      "Diverted": 0,
+      "ArrDel15": null,
+      "reason": "cancelled",
+      "count": 4151
+    },
+    {
+      "period": "2024-12",
+      "Cancelled": 0,
+      "Diverted": 1,
+      "ArrDel15": null,
+      "reason": "diverted",
+      "count": 1598
+    },
+    {
+      "period": "2024-12",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 0,
+      "reason": "kept",
+      "count": 461111
+    },
+    {
+      "period": "2024-12",
+      "Cancelled": 0,
+      "Diverted": 0,
+      "ArrDel15": 1,
+      "reason": "kept",
+      "count": 123721
+    }
+  ],
+  "schedule_duplicates": {
+    "groups": 0,
+    "groups_after_filters": 0,
+    "conflicting_labels": 0
+  },
+  "midnight_examples": [
+    {
+      "FlightDate": "2023-06-30",
+      "Reporting_Airline": "HA",
+      "Flight_Number_Reporting_Airline": "1010",
+      "OriginAirportID": 12173,
+      "DestAirportID": 12892,
+      "CRSDepTime": "1530",
+      "CRSArrTime": "2400",
+      "reason": "kept"
+    },
+    {
+      "FlightDate": "2024-03-08",
+      "Reporting_Airline": "HA",
+      "Flight_Number_Reporting_Airline": "1004",
+      "OriginAirportID": 12173,
+      "DestAirportID": 12892,
+      "CRSDepTime": "2400",
+      "CRSArrTime": "0710",
+      "reason": "kept"
+    }
+  ],
+  "classes": {
+    "0": 10871985,
+    "1": 2836664
+  }
+}
