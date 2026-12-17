@@ -1,0 +1,36 @@
+== Physical Plan ==
+* HashAggregate (5)
++- Exchange (4)
+   +- * HashAggregate (3)
+      +- * ColumnarToRow (2)
+         +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [3]: [Reporting_Airline#110, Distance#117, ArrDel15#118]
+Batched: true
+Location: InMemoryFileIndex [file:/kaggle/working/tmpg91y0e7p/uncompressed]
+ReadSchema: struct<Reporting_Airline:string,Distance:double,ArrDel15:int>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [Reporting_Airline#110, Distance#117, ArrDel15#118]
+
+(3) HashAggregate [codegen id : 1]
+Input [3]: [Reporting_Airline#110, Distance#117, ArrDel15#118]
+Keys [1]: [Reporting_Airline#110]
+Functions [3]: [partial_count(1), partial_sum(ArrDel15#118), partial_sum(Distance#117)]
+Aggregate Attributes [3]: [count#271L, sum#272L, sum#273]
+Results [4]: [Reporting_Airline#110, count#274L, sum#275L, sum#276]
+
+(4) Exchange
+Input [4]: [Reporting_Airline#110, count#274L, sum#275L, sum#276]
+Arguments: hashpartitioning(Reporting_Airline#110, 8), ENSURE_REQUIREMENTS, [plan_id=170]
+
+(5) HashAggregate [codegen id : 2]
+Input [4]: [Reporting_Airline#110, count#274L, sum#275L, sum#276]
+Keys [1]: [Reporting_Airline#110]
+Functions [3]: [count(1), sum(ArrDel15#118), sum(Distance#117)]
+Aggregate Attributes [3]: [count(1)#260L, sum(ArrDel15#118)#262L, sum(Distance#117)#264]
+Results [4]: [Reporting_Airline#110, count(1)#260L AS flights#261L, sum(ArrDel15#118)#262L AS delayed#263L, sum(Distance#117)#264 AS miles#265]
+
+

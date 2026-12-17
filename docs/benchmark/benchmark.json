@@ -1,0 +1,44 @@
+{
+  "rows": 13708649,
+  "month": "2023-01",
+  "month_rows": 527197,
+  "sizes": {
+    "csv": {
+      "files": 24,
+      "bytes": 832639329
+    },
+    "uncompressed": {
+      "files": 24,
+      "bytes": 159891531
+    },
+    "snappy": {
+      "files": 24,
+      "bytes": 158975300
+    },
+    "zstd": {
+      "files": 24,
+      "bytes": 152789737
+    }
+  },
+  "repeats": 3,
+  "median_seconds": {
+    "csv": 14.076371405000032,
+    "uncompressed": 1.3414126659999965,
+    "snappy": 1.130060200999992,
+    "zstd": 1.2281088360000467,
+    "flat_month": 0.6919551720000072,
+    "partitioned_month": 0.2688581329999806,
+    "cached": 1.262118661000045
+  },
+  "cache_fill_seconds": 5.638111557999991,
+  "node": {
+    "spark": "3.5.5",
+    "python": "3.13.18",
+    "master": "local[2]",
+    "cpu_visible": 4,
+    "machine": "x86_64",
+    "driver_memory": "4g",
+    "shuffle_partitions": "8"
+  },
+  "manifest_sha256": "d74032a0a2b0324a43bfd3e230b69fb10df6d5916ebf1d238e7f3ec7d858f5c8"
+}

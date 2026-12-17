@@ -1,0 +1,53 @@
+== Physical Plan ==
+* HashAggregate (8)
++- Exchange (7)
+   +- * HashAggregate (6)
+      +- InMemoryTableScan (1)
+            +- InMemoryRelation (2)
+                  +- * Project (5)
+                     +- * ColumnarToRow (4)
+                        +- Scan parquet  (3)
+
+
+(1) InMemoryTableScan
+Output [3]: [Reporting_Airline#149, ArrDel15#157, Distance#156]
+Arguments: [Reporting_Airline#149, ArrDel15#157, Distance#156]
+
+(2) InMemoryRelation
+Arguments: [Reporting_Airline#149, ArrDel15#157, Distance#156], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@38531b16,StorageLevel(disk, memory, deserialized, 1 replicas),*(1) Project [Reporting_Airline#149, ArrDel15#157, Distance#156]
++- *(1) ColumnarToRow
+   +- FileScan parquet [Reporting_Airline#149,Distance#156,ArrDel15#157] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/kaggle/working/tmpg91y0e7p/snappy], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Reporting_Airline:string,Distance:double,ArrDel15:int>
+,None)
+
+(3) Scan parquet 
+Output [3]: [Reporting_Airline#149, Distance#156, ArrDel15#157]
+Batched: true
+Location: InMemoryFileIndex [file:/kaggle/working/tmpg91y0e7p/snappy]
+ReadSchema: struct<Reporting_Airline:string,Distance:double,ArrDel15:int>
+
+(4) ColumnarToRow [codegen id : 1]
+Input [3]: [Reporting_Airline#149, Distance#156, ArrDel15#157]
+
+(5) Project [codegen id : 1]
+Output [3]: [Reporting_Airline#149, ArrDel15#157, Distance#156]
+Input [3]: [Reporting_Airline#149, Distance#156, ArrDel15#157]
+
+(6) HashAggregate [codegen id : 1]
+Input [3]: [Reporting_Airline#149, ArrDel15#157, Distance#156]
+Keys [1]: [Reporting_Airline#149]
+Functions [3]: [partial_count(1), partial_sum(ArrDel15#157), partial_sum(Distance#156)]
+Aggregate Attributes [3]: [count#1141L, sum#1142L, sum#1143]
+Results [4]: [Reporting_Airline#149, count#1144L, sum#1145L, sum#1146]
+
+(7) Exchange
+Input [4]: [Reporting_Airline#149, count#1144L, sum#1145L, sum#1146]
+Arguments: hashpartitioning(Reporting_Airline#149, 8), ENSURE_REQUIREMENTS, [plan_id=991]
+
+(8) HashAggregate [codegen id : 2]
+Input [4]: [Reporting_Airline#149, count#1144L, sum#1145L, sum#1146]
+Keys [1]: [Reporting_Airline#149]
+Functions [3]: [count(1), sum(ArrDel15#157), sum(Distance#156)]
+Aggregate Attributes [3]: [count(1)#1086L, sum(ArrDel15#157)#1088L, sum(Distance#156)#1090]
+Results [4]: [Reporting_Airline#149, count(1)#1086L AS flights#1087L, sum(ArrDel15#157)#1088L AS delayed#1089L, sum(Distance#156)#1090 AS miles#1091]
+
+
