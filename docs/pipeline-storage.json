@@ -1,0 +1,223 @@
+{
+  "spark": "3.5.5",
+  "rows": 13708649,
+  "classes": {
+    "0": 10871985,
+    "1": 2836664
+  },
+  "schema": {
+    "FlightDate": "date",
+    "DayOfWeek": "int",
+    "Reporting_Airline": "string",
+    "Flight_Number_Reporting_Airline": "string",
+    "OriginAirportID": "int",
+    "DestAirportID": "int",
+    "CRSDepTime": "string",
+    "CRSArrTime": "string",
+    "CRSElapsedTime": "double",
+    "Distance": "double",
+    "ArrDel15": "int",
+    "Cancelled": "int",
+    "Diverted": "int",
+    "year": "int",
+    "month": "int"
+  },
+  "compression": "snappy",
+  "partitions": 24,
+  "parquet_bytes": 83230639,
+  "row_comparison": "passed",
+  "files": [
+    {
+      "period": "2023-01",
+      "path": "year=2023/month=1/part-00018-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3177999,
+      "sha256": "1d4fb95b95fc0334b471b73e05348ceb17e9e7feebc54e5c1d4a8f842359c4cd",
+      "rows": 527197,
+      "delayed": 116713
+    },
+    {
+      "period": "2023-02",
+      "path": "year=2023/month=2/part-00014-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 2933724,
+      "sha256": "231be8433b0dc46059fa5d3fa27a66bc7305ed478224062ff28a141eca606757",
+      "rows": 492747,
+      "delayed": 92969
+    },
+    {
+      "period": "2023-03",
+      "path": "year=2023/month=3/part-00007-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3404280,
+      "sha256": "27bbec06b376342ae1254cd14871759222999eb545d24634b92b1f689b1e54fe",
+      "rows": 571532,
+      "delayed": 136043
+    },
+    {
+      "period": "2023-04",
+      "path": "year=2023/month=4/part-00006-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3302312,
+      "sha256": "0ac7eaf7c27342f921ba45bb31c30dabb183e021f684120aa8b6a6e1fad07515",
+      "rows": 550249,
+      "delayed": 125882
+    },
+    {
+      "period": "2023-05",
+      "path": "year=2023/month=5/part-00008-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3282253,
+      "sha256": "0db30185463b7415e03d44085bbc28f6e5ea312ce219e1a97394d190c6f05f4a",
+      "rows": 575429,
+      "delayed": 104119
+    },
+    {
+      "period": "2023-06",
+      "path": "year=2023/month=6/part-00018-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3393466,
+      "sha256": "00a0aa6a35117ecc57336fcf0b5235054d217ddd42b4833af8d6a71fadd11281",
+      "rows": 562804,
+      "delayed": 152268
+    },
+    {
+      "period": "2023-07",
+      "path": "year=2023/month=7/part-00004-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3395541,
+      "sha256": "04fb81ec059f97ee4125bf760392c9039aea287204a91836c1aa9a59ab1a995b",
+      "rows": 585058,
+      "delayed": 167080
+    },
+    {
+      "period": "2023-08",
+      "path": "year=2023/month=8/part-00014-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3406908,
+      "sha256": "15fcc226a8eb609397ee932e5b07485377050de5068210e8e0d9286be33fea1f",
+      "rows": 592142,
+      "delayed": 128439
+    },
+    {
+      "period": "2023-09",
+      "path": "year=2023/month=9/part-00022-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3449770,
+      "sha256": "ae6708124e1e281e932f567418ed540774fc8c93341372ba7618d5f76feadf0c",
+      "rows": 560887,
+      "delayed": 104699
+    },
+    {
+      "period": "2023-10",
+      "path": "year=2023/month=10/part-00017-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3684359,
+      "sha256": "9586def6b8333e136c7bb9f8cc33800bd3587a499853bd68f0cf9c461a56fa92",
+      "rows": 596003,
+      "delayed": 92985
+    },
+    {
+      "period": "2023-11",
+      "path": "year=2023/month=11/part-00007-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3403246,
+      "sha256": "d0d94bf54a738e8d1e05a069a914d763860d3c668fcdf409d4627686b4d26d85",
+      "rows": 562413,
+      "delayed": 76348
+    },
+    {
+      "period": "2023-12",
+      "path": "year=2023/month=12/part-00001-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3702504,
+      "sha256": "23fa1dd1a9eea78c805d0dd04c49412e3bb8b38072e815ad07238dd3c6155dc4",
+      "rows": 566941,
+      "delayed": 89153
+    },
+    {
+      "period": "2024-01",
+      "path": "year=2024/month=1/part-00002-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3231617,
+      "sha256": "e01644443dc971afd4d5d5c5ffd79be1535a9bd421a56e4ac33cdada87694011",
+      "rows": 525370,
+      "delayed": 126410
+    },
+    {
+      "period": "2024-02",
+      "path": "year=2024/month=2/part-00023-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 2945648,
+      "sha256": "7696754b13d7d91560955bc9f8c1f2a4911d3d2ea11d4d578e64f8f3b0954524",
+      "rows": 515269,
+      "delayed": 82036
+    },
+    {
+      "period": "2024-03",
+      "path": "year=2024/month=3/part-00006-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3531172,
+      "sha256": "155a6a35e62b895e92bd9274aa085eb74db7b9f6cb8f9d0e2d5b33b1b5cd59bd",
+      "rows": 585413,
+      "delayed": 122032
+    },
+    {
+      "period": "2024-04",
+      "path": "year=2024/month=4/part-00009-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3224615,
+      "sha256": "1434fa8d5c7515a55be7527260fe3e454ca09278f5e4d3e61138c669f31b216b",
+      "rows": 576915,
+      "delayed": 109948
+    },
+    {
+      "period": "2024-05",
+      "path": "year=2024/month=5/part-00013-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3765031,
+      "sha256": "04cb86e57c6e9b8426193ea78866c2fa8f7c5fec93fcf80112b666329bc4fd79",
+      "rows": 599226,
+      "delayed": 158276
+    },
+    {
+      "period": "2024-06",
+      "path": "year=2024/month=6/part-00004-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3838598,
+      "sha256": "3847fdba4581c603acfe3a69ad731a0d0b158dc44da2507b8ee4caed28e83083",
+      "rows": 601272,
+      "delayed": 149945
+    },
+    {
+      "period": "2024-07",
+      "path": "year=2024/month=7/part-00006-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 4344976,
+      "sha256": "d9296d6ec157a7086d307755169344b4e0b258f43707841bba89a476846d554d",
+      "rows": 613938,
+      "delayed": 181865
+    },
+    {
+      "period": "2024-08",
+      "path": "year=2024/month=8/part-00001-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3559532,
+      "sha256": "977242650849e0f76904c13797e5cddef168426e3f5bf11502133bc060d5456e",
+      "rows": 604303,
+      "delayed": 141812
+    },
+    {
+      "period": "2024-09",
+      "path": "year=2024/month=9/part-00013-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3353128,
+      "sha256": "a5e0a240e8216f9497850544e6453f384d2190f85f8f72a11fb919074fc8efc6",
+      "rows": 578262,
+      "delayed": 89678
+    },
+    {
+      "period": "2024-10",
+      "path": "year=2024/month=10/part-00005-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3592100,
+      "sha256": "bb7dca1bbdb27ba8dda368cea48ef226d6a2b945db94c00ab50ecddff1358fbc",
+      "rows": 608514,
+      "delayed": 80343
+    },
+    {
+      "period": "2024-11",
+      "path": "year=2024/month=11/part-00011-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3494270,
+      "sha256": "99568a67cb54e6d3a682a0d6bf5d8b49ea55d4b5ecd7d42f8bbf442475f87e9f",
+      "rows": 571933,
+      "delayed": 83900
+    },
+    {
+      "period": "2024-12",
+      "path": "year=2024/month=12/part-00021-314bf411-b41c-49c3-82d3-6d4d580178e7.c000.snappy.parquet",
+      "bytes": 3813590,
+      "sha256": "133677d89d1c33aabad418e732bfa1d50c4c3edc59d650c35f75f00ecf7942d0",
+      "rows": 584832,
+      "delayed": 123721
+    }
+  ]
+}
