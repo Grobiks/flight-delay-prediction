@@ -1,0 +1,15 @@
+{
+  "id": "grobikso/flight-delay-team-13-cpu",
+  "title": "Flight Delay Team 13 CPU",
+  "code_file": "check_cpu.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "grobikso/flight-delay-team-13-sample"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

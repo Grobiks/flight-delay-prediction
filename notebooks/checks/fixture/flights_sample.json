@@ -1,0 +1,98 @@
+[
+  {
+    "FlightDate": "2023-01-01",
+    "DayOfWeek": 7,
+    "Reporting_Airline": "DL",
+    "OriginAirportID": 12478,
+    "DestAirportID": 11298,
+    "CRSDepTime": 800,
+    "CRSArrTime": 1100,
+    "CRSElapsedTime": 240,
+    "Distance": 1391,
+    "ArrDel15": 0
+  },
+  {
+    "FlightDate": "2023-02-01",
+    "DayOfWeek": 3,
+    "Reporting_Airline": "AA",
+    "OriginAirportID": 12478,
+    "DestAirportID": 12892,
+    "CRSDepTime": 900,
+    "CRSArrTime": 1200,
+    "CRSElapsedTime": 360,
+    "Distance": 2475,
+    "ArrDel15": 1
+  },
+  {
+    "FlightDate": "2023-12-31",
+    "DayOfWeek": 7,
+    "Reporting_Airline": "AA",
+    "OriginAirportID": 12478,
+    "DestAirportID": 12892,
+    "CRSDepTime": 1000,
+    "CRSArrTime": 1300,
+    "CRSElapsedTime": 360,
+    "Distance": 2475,
+    "ArrDel15": 0
+  },
+  {
+    "FlightDate": "2024-01-01",
+    "DayOfWeek": 1,
+    "Reporting_Airline": "DL",
+    "OriginAirportID": 12478,
+    "DestAirportID": 11298,
+    "CRSDepTime": 1100,
+    "CRSArrTime": 1400,
+    "CRSElapsedTime": 240,
+    "Distance": 1391,
+    "ArrDel15": 1
+  },
+  {
+    "FlightDate": "2024-06-30",
+    "DayOfWeek": 7,
+    "Reporting_Airline": "AA",
+    "OriginAirportID": 12478,
+    "DestAirportID": 12892,
+    "CRSDepTime": 1200,
+    "CRSArrTime": 1500,
+    "CRSElapsedTime": 360,
+    "Distance": 2475,
+    "ArrDel15": 0
+  },
+  {
+    "FlightDate": "2024-07-01",
+    "DayOfWeek": 1,
+    "Reporting_Airline": "AA",
+    "OriginAirportID": 12478,
+    "DestAirportID": 12892,
+    "CRSDepTime": 1300,
+    "CRSArrTime": 1600,
+    "CRSElapsedTime": 360,
+    "Distance": 2475,
+    "ArrDel15": 0
+  },
+  {
+    "FlightDate": "2024-08-01",
+    "DayOfWeek": 4,
+    "Reporting_Airline": "DL",
+    "OriginAirportID": 12478,
+    "DestAirportID": 11298,
+    "CRSDepTime": 1400,
+    "CRSArrTime": 1700,
+    "CRSElapsedTime": 240,
+    "Distance": 1391,
+    "ArrDel15": 1
+  },
+  {
+    "FlightDate": "2024-12-31",
+    "DayOfWeek": 2,
+    "Reporting_Airline": "AA",
+    "OriginAirportID": 12478,
+    "DestAirportID": 12892,
+    "CRSDepTime": 1500,
+    "CRSArrTime": 1800,
+    "CRSElapsedTime": 360,
+    "Distance": 2475,
+    "ArrDel15": 1
+  }
+]
