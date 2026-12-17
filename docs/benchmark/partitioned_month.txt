@@ -1,0 +1,42 @@
+== Physical Plan ==
+* HashAggregate (6)
++- Exchange (5)
+   +- * HashAggregate (4)
+      +- * Project (3)
+         +- * ColumnarToRow (2)
+            +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [5]: [Reporting_Airline#28, Distance#35, ArrDel15#36, year#39, month#40]
+Batched: true
+Location: InMemoryFileIndex [file:/kaggle/working/tmpg91y0e7p/partitioned]
+PartitionFilters: [isnotnull(year#39), isnotnull(month#40), (year#39 = 2023), (month#40 = 1)]
+ReadSchema: struct<Reporting_Airline:string,Distance:double,ArrDel15:int>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [5]: [Reporting_Airline#28, Distance#35, ArrDel15#36, year#39, month#40]
+
+(3) Project [codegen id : 1]
+Output [3]: [Reporting_Airline#28, Distance#35, ArrDel15#36]
+Input [5]: [Reporting_Airline#28, Distance#35, ArrDel15#36, year#39, month#40]
+
+(4) HashAggregate [codegen id : 1]
+Input [3]: [Reporting_Airline#28, Distance#35, ArrDel15#36]
+Keys [1]: [Reporting_Airline#28]
+Functions [3]: [partial_count(1), partial_sum(ArrDel15#36), partial_sum(Distance#35)]
+Aggregate Attributes [3]: [count#782L, sum#783L, sum#784]
+Results [4]: [Reporting_Airline#28, count#785L, sum#786L, sum#787]
+
+(5) Exchange
+Input [4]: [Reporting_Airline#28, count#785L, sum#786L, sum#787]
+Arguments: hashpartitioning(Reporting_Airline#28, 8), ENSURE_REQUIREMENTS, [plan_id=680]
+
+(6) HashAggregate [codegen id : 2]
+Input [4]: [Reporting_Airline#28, count#785L, sum#786L, sum#787]
+Keys [1]: [Reporting_Airline#28]
+Functions [3]: [count(1), sum(ArrDel15#36), sum(Distance#35)]
+Aggregate Attributes [3]: [count(1)#772L, sum(ArrDel15#36)#774L, sum(Distance#35)#776]
+Results [4]: [Reporting_Airline#28, count(1)#772L AS flights#773L, sum(ArrDel15#36)#774L AS delayed#775L, sum(Distance#35)#776 AS miles#777]
+
+
