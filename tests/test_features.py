@@ -1,9 +1,9 @@
 from datetime import date
 
 import pytest
-from pyspark.sql import functions as F
 
 from flight_delay.features import FEATURE_COLUMNS, transform_features
+from pyspark.sql import functions as F
 
 
 @pytest.fixture

@@ -8,10 +8,9 @@
 from pathlib import Path
 from runpy import run_path
 
-from pyspark.sql import functions as F
-
-from flight_delay.columns import SCHEDULE_COLUMNS, TARGET
 from flight_delay.features import FEATURE_COLUMNS, transform_features
+from pyspark.sql import functions as F
+from flight_delay.columns import SCHEDULE_COLUMNS, TARGET
 
 
 def _schema_sample_path() -> Path:
