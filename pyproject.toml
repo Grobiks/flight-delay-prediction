@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools==80.9.0"]
 build-backend = "setuptools.build_meta"
@@ -18,3 +19,10 @@ markers = ["integration: tests requiring the external full BTS schema sample"]
 
 [dependency-groups]
 dev = ["pytest==9.2.0", "ruff==0.15.20"]
+
+[tool.ruff]
+src = ["src"]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

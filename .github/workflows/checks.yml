@@ -10,56 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-
-      - name: Install dependencies
-        run: |
-          python -m pip install -r requirements.txt
-          python -m pip install --force-reinstall ruff==0.15.20
-
-      - name: Debug environment
-        run: |
-          echo "=== Python ==="
-          python --version
-
-          echo "=== Ruff ==="
-          python -m ruff --version
-          python -m pip show ruff
-
-          echo "=== Commit ==="
-          git rev-parse HEAD
-
-          echo "=== Git status ==="
-          git status --short
-
-      - name: Debug Ruff configuration
-        run: |
-          echo "=== pyproject.toml ==="
-          cat pyproject.toml
-
-          echo "=== Ruff settings ==="
-          python -m ruff check --show-settings tests/test_features.py
-
-      - name: Debug test files
-        run: |
-          echo "=== tests/test_features.py ==="
-          sed -n '1,25p' tests/test_features.py
-
-          echo "=== tests/test_features_integration.py ==="
-          sed -n '1,30p' tests/test_features_integration.py
-
-      - name: Debug Ruff import fixes
-        run: |
-          python -m ruff check tests/test_features.py tests/test_features_integration.py --diff || true
-
-      - name: Run Ruff
-        run: python -m ruff check .
-
-      - name: Check formatting
-        run: python -m ruff format --check .
-
-      - name: Run tests
-        run: python -m pytest -q
+      - run: python -m pip install -r requirements.txt
+      - run: python -m ruff check .
+      - run: python -m ruff format --check .
+      - run: python -m pytest -q

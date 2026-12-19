@@ -1,9 +1,9 @@
 from datetime import date
 
 import pytest
+from pyspark.sql import functions as F
 
 from flight_delay.features import FEATURE_COLUMNS, transform_features
-from pyspark.sql import functions as F
 
 
 @pytest.fixture
@@ -181,9 +181,7 @@ def test_season_boundaries(spark):
     source = spark.createDataFrame(rows, schema)
     X, _ = transform_features(source)
 
-    actual = [
-        row.season for row in X.select("month", "season").orderBy("month").collect()
-    ]
+    actual = [row.season for row in X.select("month", "season").orderBy("month").collect()]
 
     assert actual == [
         "winter",
@@ -268,9 +266,7 @@ def test_weekend(spark):
 
     actual = [
         (row.day_of_week, row.is_weekend)
-        for row in X.select("day_of_week", "is_weekend")
-        .orderBy("day_of_week")
-        .collect()
+        for row in X.select("day_of_week", "is_weekend").orderBy("day_of_week").collect()
     ]
 
     assert actual == [(5, 0), (6, 1), (7, 1)]
@@ -351,12 +347,8 @@ def test_unseen_airport_category(sample_df):
     X_train, _ = transform_features(train)
     X_test, y_test = transform_features(test)
 
-    train_airports = {
-        row[0] for row in X_train.select("OriginAirportID").distinct().collect()
-    }
-    train_airports.update(
-        row[0] for row in X_train.select("DestAirportID").distinct().collect()
-    )
+    train_airports = {row[0] for row in X_train.select("OriginAirportID").distinct().collect()}
+    train_airports.update(row[0] for row in X_train.select("DestAirportID").distinct().collect())
 
     test_row = X_test.first()
 

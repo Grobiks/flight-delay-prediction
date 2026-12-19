@@ -58,10 +58,7 @@ def test_full_17100_flight_sample_feature_transformation(spark):
         .withColumn("time_ok", F.coalesce(time_ok, F.lit(False)))
         .withColumn("reason", reason)
     )
-    counts = {
-        row["reason"]: row["count"]
-        for row in classified.groupBy("reason").count().collect()
-    }
+    counts = {row["reason"]: row["count"] for row in classified.groupBy("reason").count().collect()}
     assert counts.get("cancelled", 0) == 796
     assert counts.get("diverted", 0) == 179
     assert counts.get("kept", 0) == 17_100
@@ -80,9 +77,7 @@ def test_full_17100_flight_sample_feature_transformation(spark):
     # The label multiset is identical before and after transformation.
     before = cleaned.groupBy(TARGET).count().orderBy(TARGET).collect()
     after = y.groupBy(TARGET).count().orderBy(TARGET).collect()
-    assert [(r[TARGET], r["count"]) for r in before] == [
-        (r[TARGET], r["count"]) for r in after
-    ]
+    assert [(r[TARGET], r["count"]) for r in before] == [(r[TARGET], r["count"]) for r in after]
 
     # Forbidden/post-event fields must never enter model features.
     forbidden = {
