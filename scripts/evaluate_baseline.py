@@ -1,16 +1,15 @@
 from pathlib import Path
 
-import pandas as pd
 import matplotlib.pyplot as plt
+import pandas as pd
 import seaborn as sns
-
 from sklearn.metrics import (
-    confusion_matrix,
-    classification_report,
     accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
     precision_score,
     recall_score,
-    f1_score,
 )
 
 INPUT_PATH = Path("reports/baseline_validation.parquet")
