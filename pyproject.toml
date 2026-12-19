@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools==80.9.0"]
 build-backend = "setuptools.build_meta"
@@ -6,6 +7,7 @@ build-backend = "setuptools.build_meta"
 name = "flight-delay-prediction"
 version = "0.1.0"
 requires-python = ">=3.11"
+dependencies = ["pyspark==3.5.5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -13,6 +15,10 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--import-mode=importlib"
+markers = ["integration: tests requiring the external full BTS schema sample"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.15.20"]
 
 [tool.ruff]
 src = ["src"]
