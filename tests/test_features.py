@@ -102,10 +102,7 @@ def test_time_conversion(sample_df):
 def test_feature_columns(sample_df):
     X = transform_features(sample_df)
 
-    assert (
-        tuple(column for column in X.columns if column in FEATURE_COLUMNS)
-        == FEATURE_COLUMNS
-    )
+    assert tuple(column for column in X.columns if column in FEATURE_COLUMNS) == FEATURE_COLUMNS
     assert "ArrDel15" in X.columns and "FlightDate" in X.columns
 
     forbidden = {
@@ -268,9 +265,7 @@ def test_weekend(spark):
 
     actual = [
         (row.day_of_week, row.is_weekend)
-        for row in X.select("day_of_week", "is_weekend")
-        .orderBy("day_of_week")
-        .collect()
+        for row in X.select("day_of_week", "is_weekend").orderBy("day_of_week").collect()
     ]
 
     assert actual == [(5, 0), (6, 1), (7, 1)]
@@ -351,12 +346,8 @@ def test_unseen_airport_category(sample_df):
     X_train = transform_features(train)
     X_test = transform_features(test)
 
-    train_airports = {
-        row[0] for row in X_train.select("OriginAirportID").distinct().collect()
-    }
-    train_airports.update(
-        row[0] for row in X_train.select("DestAirportID").distinct().collect()
-    )
+    train_airports = {row[0] for row in X_train.select("OriginAirportID").distinct().collect()}
+    train_airports.update(row[0] for row in X_train.select("DestAirportID").distinct().collect())
 
     test_row = X_test.first()
 
