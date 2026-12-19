@@ -3,9 +3,9 @@
 **Подготовка выборки:** commit
 `e2d3a4c6775adc946a9c136a94e600a449aa5433`.
 
-**Подготовка:** [Kaggle Notebook `Team13 Prepare Flights`] (https://www.kaggle.com/code/ivankovdmitrij/team13-prepare-flights/notebook).
+**Подготовка:** [Kaggle Notebook `Team13 Prepare Flights`](https://www.kaggle.com/code/ivankovdmitrij/team13-prepare-flights/notebook).
 
-**Обучение:** [Kaggle Notebook `Team13 Baselines`] (https://www.kaggle.com/code/ivankovdmitrij/team13-baselines/notebook).
+**Обучение:** [Kaggle Notebook `Team13 Baselines`](https://www.kaggle.com/code/ivankovdmitrij/team13-baselines/notebook).
 
 **Версия данных:** snapshot `d91765bb93b549f995978e53ff8e05b0`, version
 `1`.\
