@@ -1,0 +1,55 @@
+{
+  "snapshot": "d91765bb93b549f995978e53ff8e05b0",
+  "features": [
+    "departure_hour",
+    "month",
+    "day_of_week",
+    "is_weekend",
+    "season",
+    "route",
+    "Reporting_Airline",
+    "OriginAirportID",
+    "DestAirportID",
+    "Distance",
+    "CRSElapsedTime"
+  ],
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3"
+  },
+  "metrics": {
+    "constant": {
+      "average_precision": 0.21996612276018704,
+      "roc_auc": 0.5,
+      "train_rate": 0.20563774783113925,
+      "fit_predict_s": 0.010912647999930414,
+      "device": "CPU"
+    },
+    "logistic": {
+      "average_precision": 0.32228074301008147,
+      "roc_auc": 0.6427766870674351,
+      "fit_s": 183.17921440299995,
+      "device": "CPU",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 300,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  }
+}
