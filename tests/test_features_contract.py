@@ -40,25 +40,30 @@ def test_features_are_independent_of_target_and_forbidden_fields(spark):
             "1100",
             120.0,
             500.0,
-            0,
+            1,
             0,
             0,
         ),
     ]
     source = spark.createDataFrame(rows, schema)
-    X = transform_features(source)
+    prepared = transform_features(source)
+    changed = transform_features(source.withColumn("ArrDel15", 1 - F.col("ArrDel15")))
 
-    changed_target = source.withColumn("ArrDel15", 1 - F.col("ArrDel15"))
-    X_changed = transform_features(changed_target)
+    assert tuple(prepared.columns) == (*FEATURE_COLUMNS, "FlightDate", "ArrDel15")
+    assert {"FlightDate", "ArrDel15", "Cancelled", "Diverted"}.isdisjoint(FEATURE_COLUMNS)
 
-    assert tuple(column for column in X.columns if column in FEATURE_COLUMNS) == FEATURE_COLUMNS
-    assert X.select(*FEATURE_COLUMNS).exceptAll(X_changed.select(*FEATURE_COLUMNS)).count() == 0
-    assert X_changed.select(*FEATURE_COLUMNS).exceptAll(X.select(*FEATURE_COLUMNS)).count() == 0
-    assert X.select("ArrDel15").exceptAll(X_changed.select("ArrDel15")).count() == 2
+    # Сравниваем рейсы по маршруту и дате, независимо от порядка строк Spark.
+    def by_flight(frame):
+        return sorted(
+            (row.FlightDate, row.route, row.ArrDel15, tuple(row[c] for c in FEATURE_COLUMNS))
+            for row in frame.collect()
+        )
 
-    # Both outputs preserve cardinality; y contains only the label.
-    assert X.count() == 2
-    assert {row.FlightDate: row.ArrDel15 for row in X.collect()} == {
-        date(2023, 1, 2): 0,
-        date(2023, 1, 3): 0,
-    }
+    original = by_flight(prepared)
+    assert [(day, route, label) for day, route, label, _ in original] == [
+        (date(2023, 1, 2), "10->20", 0),
+        (date(2023, 1, 3), "20->10", 1),
+    ]
+    assert by_flight(changed) == [
+        (day, route, 1 - label, features) for day, route, label, features in original
+    ]
