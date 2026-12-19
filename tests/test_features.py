@@ -102,7 +102,10 @@ def test_time_conversion(sample_df):
 def test_feature_columns(sample_df):
     X = transform_features(sample_df)
 
-    assert tuple(column for column in X.columns if column in FEATURE_COLUMNS) == FEATURE_COLUMNS
+    assert (
+        tuple(column for column in X.columns if column in FEATURE_COLUMNS)
+        == FEATURE_COLUMNS
+    )
     assert "ArrDel15" in X.columns and "FlightDate" in X.columns
 
     forbidden = {
@@ -180,9 +183,7 @@ def test_season_boundaries(spark):
     source = spark.createDataFrame(rows, schema)
     X = transform_features(source)
 
-    actual = [
-        row.season for row in X.select("month", "season").orderBy("month").collect()
-    ]
+    actual = [row.season for row in X.select("month", "season").orderBy("month").collect()]
 
     assert actual == [
         "winter",
