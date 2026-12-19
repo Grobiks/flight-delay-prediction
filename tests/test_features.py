@@ -91,7 +91,7 @@ def sample_df(spark):
 
 
 def test_time_conversion(sample_df):
-    X, _ = transform_features(sample_df)
+    X = transform_features(sample_df)
 
     hours = [row.departure_hour for row in X.select("departure_hour").collect()]
 
@@ -100,10 +100,10 @@ def test_time_conversion(sample_df):
 
 
 def test_feature_columns(sample_df):
-    X, y = transform_features(sample_df)
+    X = transform_features(sample_df)
 
-    assert tuple(X.columns) == FEATURE_COLUMNS
-    assert y.columns == ["ArrDel15"]
+    assert tuple(column for column in X.columns if column in FEATURE_COLUMNS) == FEATURE_COLUMNS
+    assert "ArrDel15" in X.columns and "FlightDate" in X.columns
 
     forbidden = {
         "FlightDate",
@@ -114,17 +114,16 @@ def test_feature_columns(sample_df):
         "CRSArrTime",
     }
 
-    assert forbidden.isdisjoint(X.columns)
+    assert forbidden.isdisjoint(set(X.columns) - {"FlightDate", "ArrDel15"})
 
 
 def test_row_and_target_preservation(sample_df):
-    X, y = transform_features(sample_df)
+    X = transform_features(sample_df)
 
     assert X.count() == sample_df.count()
-    assert y.count() == sample_df.count()
 
     before = sample_df.groupBy("ArrDel15").count().orderBy("ArrDel15").collect()
-    after = y.groupBy("ArrDel15").count().orderBy("ArrDel15").collect()
+    after = X.groupBy("ArrDel15").count().orderBy("ArrDel15").collect()
 
     assert [(r["ArrDel15"], r["count"]) for r in before] == [
         (r["ArrDel15"], r["count"]) for r in after
@@ -179,9 +178,11 @@ def test_season_boundaries(spark):
     ]
 
     source = spark.createDataFrame(rows, schema)
-    X, _ = transform_features(source)
+    X = transform_features(source)
 
-    actual = [row.season for row in X.select("month", "season").orderBy("month").collect()]
+    actual = [
+        row.season for row in X.select("month", "season").orderBy("month").collect()
+    ]
 
     assert actual == [
         "winter",
@@ -262,11 +263,13 @@ def test_weekend(spark):
     ]
 
     source = spark.createDataFrame(rows, schema)
-    X, _ = transform_features(source)
+    X = transform_features(source)
 
     actual = [
         (row.day_of_week, row.is_weekend)
-        for row in X.select("day_of_week", "is_weekend").orderBy("day_of_week").collect()
+        for row in X.select("day_of_week", "is_weekend")
+        .orderBy("day_of_week")
+        .collect()
     ]
 
     assert actual == [(5, 0), (6, 1), (7, 1)]
@@ -308,7 +311,7 @@ def test_unknown_categories(spark):
     ]
 
     source = spark.createDataFrame(rows, schema)
-    X, _ = transform_features(source)
+    X = transform_features(source)
 
     row = X.first()
 
@@ -324,7 +327,7 @@ def test_invalid_departure_time_becomes_null(sample_df):
         F.lit("1260"),
     )
 
-    X, _ = transform_features(source)
+    X = transform_features(source)
 
     assert X.filter(F.col("departure_hour").isNull()).count() == 4
 
@@ -344,11 +347,15 @@ def test_unseen_airport_category(sample_df):
         F.lit(99999),
     )
 
-    X_train, _ = transform_features(train)
-    X_test, y_test = transform_features(test)
+    X_train = transform_features(train)
+    X_test = transform_features(test)
 
-    train_airports = {row[0] for row in X_train.select("OriginAirportID").distinct().collect()}
-    train_airports.update(row[0] for row in X_train.select("DestAirportID").distinct().collect())
+    train_airports = {
+        row[0] for row in X_train.select("OriginAirportID").distinct().collect()
+    }
+    train_airports.update(
+        row[0] for row in X_train.select("DestAirportID").distinct().collect()
+    )
 
     test_row = X_test.first()
 
@@ -357,4 +364,4 @@ def test_unseen_airport_category(sample_df):
     assert test_row.DestAirportID == "12892"
     assert test_row.route == "99999->12892"
     assert X_test.count() == 1
-    assert y_test.count() == 1
+    assert X_test.select("ArrDel15").count() == 1

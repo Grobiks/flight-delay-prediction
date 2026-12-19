@@ -33,7 +33,7 @@ EXCLUDED_FROM_FEATURES = (
 )
 
 
-def transform_features(df: DataFrame) -> tuple[DataFrame, DataFrame]:
+def transform_features(df: DataFrame) -> DataFrame:
     """Build model features and target from cleaned BTS flight records.
 
     The function does not fit category encoders or calculate statistics.
@@ -44,8 +44,8 @@ def transform_features(df: DataFrame) -> tuple[DataFrame, DataFrame]:
         df: Cleaned Spark DataFrame.
 
     Returns:
-        Tuple (X, y), preserving the original row count
-        and row-level correspondence.
+        A single table with features, FlightDate, and target, preserving
+        row-level correspondence.
     """
     required_columns = set(SCHEDULE_COLUMNS) | {TARGET}
 
@@ -114,10 +114,7 @@ def transform_features(df: DataFrame) -> tuple[DataFrame, DataFrame]:
         ).alias("DestAirportID"),
         F.col("Distance").cast("double").alias("Distance"),
         F.col("CRSElapsedTime").cast("double").alias("CRSElapsedTime"),
+        F.to_date("FlightDate").alias("FlightDate"),
         F.col(TARGET).cast("int").alias(TARGET),
     )
-
-    X = prepared.select(*FEATURE_COLUMNS)
-    y = prepared.select(TARGET)
-
-    return X, y
+    return prepared

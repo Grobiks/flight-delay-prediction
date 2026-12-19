@@ -69,14 +69,13 @@ def test_full_17100_flight_sample_feature_transformation(spark):
     )
     assert cleaned.count() == 17_100
 
-    X, y = transform_features(cleaned)
-    assert X.count() == y.count() == 17_100
-    assert tuple(X.columns) == FEATURE_COLUMNS
-    assert y.columns == [TARGET]
+    X = transform_features(cleaned)
+    assert X.count() == 17_100
+    assert tuple(column for column in X.columns if column in FEATURE_COLUMNS) == FEATURE_COLUMNS
 
     # The label multiset is identical before and after transformation.
     before = cleaned.groupBy(TARGET).count().orderBy(TARGET).collect()
-    after = y.groupBy(TARGET).count().orderBy(TARGET).collect()
+    after = X.groupBy(TARGET).count().orderBy(TARGET).collect()
     assert [(r[TARGET], r["count"]) for r in before] == [(r[TARGET], r["count"]) for r in after]
 
     # Forbidden/post-event fields must never enter model features.
@@ -88,13 +87,13 @@ def test_full_17100_flight_sample_feature_transformation(spark):
         "Flight_Number_Reporting_Airline",
         "CRSArrTime",
     }
-    assert forbidden.isdisjoint(X.columns)
+    assert forbidden.isdisjoint(set(X.columns) - {"FlightDate", TARGET})
 
     # Target perturbation must not change any feature values (no target leakage).
     flipped = cleaned.withColumn(TARGET, 1 - F.col(TARGET))
-    X_flipped, _ = transform_features(flipped)
-    assert X.exceptAll(X_flipped).count() == 0
-    assert X_flipped.exceptAll(X).count() == 0
+    X_flipped = transform_features(flipped)
+    assert X.select(*FEATURE_COLUMNS).exceptAll(X_flipped.select(*FEATURE_COLUMNS)).count() == 0
+    assert X_flipped.select(*FEATURE_COLUMNS).exceptAll(X.select(*FEATURE_COLUMNS)).count() == 0
 
     for column in FEATURE_COLUMNS:
         assert X.filter(F.col(column).isNull()).count() == 0, column
