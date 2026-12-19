@@ -1,0 +1,9 @@
+{
+  "evaluation_validation": "passed",
+  "test_n": 3561782,
+  "confusion_matrix": {"tp": 398315, "fp": 962375, "fn": 303004, "tn": 1898088},
+  "fp_per_1000": 270.1948069814492,
+  "fn_per_1000": 85.07089990347528,
+  "group_files_checked": ["by_period.csv", "by_Reporting_Airline.csv", "by_OriginAirportID.csv"],
+  "full_24_month_aggregates": "not_run_pyarrow_unavailable"
+}
