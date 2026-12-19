@@ -1,27 +1,56 @@
-name: tests
+name: Tests
 
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  pytest:
+  tests:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - uses: actions/setup-java@v4
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # PySpark 3.5.5 bundles Hadoop 3.3.x. Pin a supported JDK:
+      # newer default runner JDKs can fail in Hadoop UGI with
+      # UnsupportedOperationException: getSubject is not supported.
+      - name: Set up Java
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
       - name: Install dependencies
-        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
-      - name: Lint
         run: |
-          ruff check .
-          ruff format --check .
-      - name: Unit tests (synthetic data only)
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Show runtime versions
+        run: |
+          java -version
+          python --version
+          python -c "import pyspark; print('PySpark', pyspark.__version__)"
+
+      - name: Run lint
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+
+      - name: Run tests
+        env:
+          PYSPARK_PYTHON: python
+          PYSPARK_DRIVER_PYTHON: python
+          SPARK_LOCAL_IP: 127.0.0.1
         run: python -m pytest -q
