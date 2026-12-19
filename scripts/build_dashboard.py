@@ -156,7 +156,7 @@ th{color:var(--muted);font-weight:650}.table-wrap{overflow:auto;max-height:430px
 <section class="panel"><h2>Фильтры аналитики пунктуальности</h2>
 <p class="sub">Год влияет на помесячный график; минимальный размер группы и число категорий — на категориальные графики.</p>
 <div class="controls">
-<div><label for="year">Год</label><select id="year">__YEAR_OPTIONS__</select></div>
+<div><label for="year">Год на графике по месяцам</label><select id="year">__YEAR_OPTIONS__</select></div>
 <div><label for="minN">Минимум рейсов в группе</label><select id="minN"><option value="1">Без ограничения</option><option value="100">100</option><option value="500">500</option><option value="1000" selected>1 000</option><option value="5000">5 000</option><option value="10000">10 000</option></select></div>
 <div><label for="topN">Число категорий</label><select id="topN"><option>10</option><option selected>20</option><option>40</option><option>100</option><option value="all">Все</option></select></div>
 <div><label for="routeQ">Поиск маршрута</label><input id="routeQ" type="search" placeholder="Например: 12173-&gt;13830"></div>
