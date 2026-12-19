@@ -86,7 +86,7 @@ ROC-AUC вычисляется `sklearn.metrics.roc_auc_score`.
 
 ### Выбор модели
 
-Выбор модели выполняется исключительно по validation. Основной критерий — максимальный Average Precision, при равенстве — ROC-AUC.
+Выбрали модель с максимальной Average Precision на валидации. Лучший результат показал второй запуск CatBoost.
 
 По результатам сравнения:
 
@@ -214,10 +214,10 @@ ROC-AUC вычисляется `sklearn.metrics.roc_auc_score`.
 ### Обучение и исходные модели
 
 - Обучение CatBoost: [Team13 CatBoost — Kaggle](https://www.kaggle.com/code/grobikso/team13-catboost).
-- Итоговая независимая оценка: [Team13 Evaluation — Kaggle](https://www.kaggle.com/code/ivankovdmitrij/team13-evaluation).
-- Подготовка данных и split manifest: `data/prepared/split_manifest.json`.
-- Метрики baseline и validation-предсказания: `reports/baseline_metrics.json`, `reports/baseline_validation.parquet`.
-- Метрики CatBoost и validation-предсказания: `catboost_metrics.json`, `catboost_validation.parquet` из Kaggle-артефактов.
+- [Итоговая оценка в Kaggle, версия 2](https://www.kaggle.com/code/ivankovdmitrij/team13-evaluation/versions/2).
+- [Разбиение выборки](reports/split_manifest.json) и [подготовленные данные](https://www.kaggle.com/code/ivankovdmitrij/team13-prepare-flights).
+- [Метрики базовых моделей](reports/baseline_metrics.json) и baseline_validation.parquet из [Team13 Baselines](https://www.kaggle.com/code/ivankovdmitrij/team13-baselines).
+- [Метрики CatBoost](reports/catboost_metrics.json) и [контрольные суммы модели и прогнозов](reports/catboost_artifacts.sha256).
 
 ### Результаты итоговой оценки
 
@@ -231,10 +231,9 @@ ROC-AUC вычисляется `sklearn.metrics.roc_auc_score`.
 - `by_period.csv` — групповые результаты по месяцам;
 - `by_Reporting_Airline.csv` — групповые результаты по авиакомпаниям;
 - `by_OriginAirportID.csv` — групповые результаты по аэропортам отправления;
-- `by_DestAirportID.csv` — групповые результаты по аэропортам прибытия;
-- `test_predictions.parquet` — полные тестовые прогнозы.
+- `by_DestAirportID.csv` с результатами по аэропортам прибытия.
 
-Полные прогнозы предназначены в том числе для последующей передачи в задачу #15.
+Для задачи #15 скачайте `test_predictions.parquet` из [Output версии 2](https://www.kaggle.com/code/ivankovdmitrij/team13-evaluation/versions/2). В репозитории хранятся только сводные таблицы.
 
 Файл `test_predictions.parquet` содержит следующие поля:
 
@@ -254,7 +253,7 @@ ROC-AUC вычисляется `sklearn.metrics.roc_auc_score`.
 
 После загрузки модели дополнительно проверяется количество деревьев (`model.tree_count_ == 38`), соответствие списка признаков и категориальных признаков.
 
-Для групповых таблиц проверяется совпадение сумм наблюдений и матриц ошибок с общей тестовой оценкой.
+Выгрузку проверили отдельно. Для каждого из четырёх разрезов суммы TP, FP, FN и TN совпали с общей матрицей. Все 3 561 782 идентификатора уникальны. Метрики, пересчитанные по вероятностям, совпали с test_metrics.json.
 
 ### Воспроизведение
 
@@ -272,7 +271,7 @@ ROC-AUC вычисляется `sklearn.metrics.roc_auc_score`.
 8. Расчёт тестовых метрик и групповых показателей.
 9. Формирование Parquet с полными тестовыми прогнозами.
 
-Протокол решения: [reports/issue14_protocol.md](reports/issue14_protocol.md).
+[Решение о выборе модели и порога](reports/evaluation/decision.json) приняли до оценки на тесте. Для воспроизведения первой ячейки положите копию decision.json с именем frozen.json рядом с best.cbm, catboost_artifacts.sha256, catboost_metrics.json, baseline_metrics.json и двумя файлами прогнозов валидации. Для второй ячейки подключите исходное разбиение со split_manifest.json и каталогом test. Переключатель RUN_TEST по умолчанию выключен.
 
 ## Ограничения и область применимости
 
