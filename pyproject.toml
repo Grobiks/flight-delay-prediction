@@ -15,14 +15,8 @@ testpaths = ["tests"]
 addopts = "--import-mode=importlib"
 
 [tool.ruff]
-required-version = "==0.15.20"
 src = ["src"]
 line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
-
-[dependency-groups]
-dev = [
-    "pytest (>=9.2.0,<10.0.0)"
-]
