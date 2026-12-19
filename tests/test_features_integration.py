@@ -8,32 +8,21 @@
 from pathlib import Path
 from runpy import run_path
 
-import pytest
-from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
 from flight_delay.columns import SCHEDULE_COLUMNS, TARGET
 from flight_delay.features import FEATURE_COLUMNS, transform_features
 
 
-@pytest.fixture(scope="module")
-def spark():
-    session = (
-        SparkSession.builder.master("local[1]")
-        .appName("test-feature-engineering-integration")
-        .config("spark.ui.enabled", "false")
-        .config("spark.sql.shuffle.partitions", "2")
-        .getOrCreate()
-    )
-    yield session
-    session.stop()
-
-
 def _schema_sample_path() -> Path:
     """Путь к полному Parquet-примеру, поставляемому вместе с проектом."""
     project_root = Path(__file__).resolve().parents[1]
     return (
-        project_root / "runs" / "schema_sample" / "team13-schema-sample" / "schema_sample.parquet"
+        project_root
+        / "runs"
+        / "schema_sample"
+        / "team13-schema-sample"
+        / "schema_sample.parquet"
     )
 
 
@@ -53,7 +42,9 @@ def _prepare_cleaned_sample(spark, sample_path: Path):
         "Diverted",
     }
     missing = required - set(raw.columns)
-    assert not missing, f"В schema_sample.parquet отсутствуют колонки: {sorted(missing)}"
+    assert (
+        not missing
+    ), f"В schema_sample.parquet отсутствуют колонки: {sorted(missing)}"
 
     # Для sample используется один день — 2 января 2023 года.
     # Проверки даты и времени соответствуют clean_bts.py.
@@ -62,7 +53,9 @@ def _prepare_cleaned_sample(spark, sample_path: Path):
     )
 
     clock_pattern = r"^(([01][0-9]|2[0-3])[0-5][0-9]|2400)$"
-    time_ok = F.col("CRSDepTime").rlike(clock_pattern) & F.col("CRSArrTime").rlike(clock_pattern)
+    time_ok = F.col("CRSDepTime").rlike(clock_pattern) & F.col("CRSArrTime").rlike(
+        clock_pattern
+    )
 
     classified = (
         raw.withColumn("date_ok", F.coalesce(date_ok, F.lit(False)))
@@ -76,9 +69,9 @@ def _prepare_cleaned_sample(spark, sample_path: Path):
 def test_full_17100_flight_sample_feature_transformation(spark):
     """Все 17 100 рейсов проходят transform_features без потери строк и меток."""
     sample_path = _schema_sample_path()
-    assert sample_path.is_dir(), (
-        f"Не найден полный набор schema_sample.parquet. Ожидаемый путь: {sample_path}"
-    )
+    assert (
+        sample_path.is_dir()
+    ), f"Не найден полный набор schema_sample.parquet. Ожидаемый путь: {sample_path}"
 
     raw, classified = _prepare_cleaned_sample(spark, sample_path)
 
@@ -86,7 +79,8 @@ def test_full_17100_flight_sample_feature_transformation(spark):
     assert raw.count() == 18_075
 
     reason_counts = {
-        row["reason"]: row["count"] for row in classified.groupBy("reason").count().collect()
+        row["reason"]: row["count"]
+        for row in classified.groupBy("reason").count().collect()
     }
 
     # Проверяем не только итог, но и ожидаемые причины исключения.
@@ -124,6 +118,6 @@ def test_full_17100_flight_sample_feature_transformation(spark):
 
     # После очистки все признаки, обязательные для этой выборки, заполнены.
     for column in FEATURE_COLUMNS:
-        assert X.filter(F.col(column).isNull()).count() == 0, (
-            f"В признаке {column} обнаружены NULL после преобразования"
-        )
+        assert (
+            X.filter(F.col(column).isNull()).count() == 0
+        ), f"В признаке {column} обнаружены NULL после преобразования"
