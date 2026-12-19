@@ -65,14 +65,10 @@ def read_split(
     if len(frame) != stats["total_flights"]:
         expected_rows = stats["total_flights"]
         actual_rows = len(frame)
-        raise AssertionError(
-            f"{split}: expected {expected_rows:,} rows, got {actual_rows:,}"
-        )
+        raise AssertionError(f"{split}: expected {expected_rows:,} rows, got {actual_rows:,}")
 
     if int(frame[TARGET].sum()) != stats["delayed_flights"]:
-        raise AssertionError(
-            f"{split}: delayed-flight count does not match split_manifest.json"
-        )
+        raise AssertionError(f"{split}: delayed-flight count does not match split_manifest.json")
 
     if not frame["row_id"].is_unique:
         raise AssertionError(f"{split}: row_id is not unique")
@@ -100,11 +96,7 @@ def calculate_scores(
     y: np.ndarray,
     probability: np.ndarray,
 ) -> dict[str, float]:
-    if (
-        not np.isfinite(probability).all()
-        or (probability < 0).any()
-        or (probability > 1).any()
-    ):
+    if not np.isfinite(probability).all() or (probability < 0).any() or (probability > 1).any():
         raise AssertionError("Predictions contain invalid probabilities")
 
     return {
@@ -131,8 +123,7 @@ def check_baseline(
 
     if baseline_path is None:
         print(
-            "WARNING: baseline_metrics.json not found; "
-            "skipping baseline metadata check.",
+            "WARNING: baseline_metrics.json not found; skipping baseline metadata check.",
             flush=True,
         )
         return
@@ -151,8 +142,7 @@ def check_baseline(
 
     if not pred_path.is_file():
         print(
-            "NOTE: baseline_validation.parquet absent; "
-            "row_id/label cross-check skipped.",
+            "NOTE: baseline_validation.parquet absent; row_id/label cross-check skipped.",
             flush=True,
         )
         return
@@ -163,9 +153,7 @@ def check_baseline(
     )
 
     if len(other) != len(prediction) or not other["row_id"].is_unique:
-        raise AssertionError(
-            "Baseline validation predictions have unexpected row count/row_id"
-        )
+        raise AssertionError("Baseline validation predictions have unexpected row count/row_id")
 
     other = other.set_index("row_id").loc[prediction["row_id"]]
 
@@ -197,9 +185,7 @@ def main() -> None:
     snapshot = manifest["snapshot"]
 
     if snapshot != EXPECTED_SNAPSHOT and not args.allow_snapshot_mismatch:
-        raise AssertionError(
-            f"Unexpected snapshot {snapshot}; expected {EXPECTED_SNAPSHOT}"
-        )
+        raise AssertionError(f"Unexpected snapshot {snapshot}; expected {EXPECTED_SNAPSHOT}")
 
     features = manifest["features"]
 
@@ -238,8 +224,7 @@ def main() -> None:
 
         if gpu_count < 1:
             raise RuntimeError(
-                "CatBoost cannot detect CUDA GPU. Check driver/CatBoost "
-                "or use --task-type CPU."
+                "CatBoost cannot detect CUDA GPU. Check driver/CatBoost or use --task-type CPU."
             )
 
     train = read_split(
@@ -316,7 +301,7 @@ def main() -> None:
             params["devices"] = args.devices
 
         print(
-            f"\nRun {run_number}/3: depth={depth}, " f"learning_rate={learning_rate}",
+            f"\nRun {run_number}/3: depth={depth}, learning_rate={learning_rate}",
             flush=True,
         )
 
