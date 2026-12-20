@@ -1,0 +1,27 @@
+{
+  "evaluation_validation": "passed",
+  "test_n": 3561782,
+  "confusion_matrix": {
+    "tp": 398315,
+    "fp": 962375,
+    "fn": 303004,
+    "tn": 1898088
+  },
+  "fp_per_1000": 270.1948069814492,
+  "fn_per_1000": 85.07089990347528,
+  "group_files_checked": [
+    "by_DestAirportID.csv",
+    "by_OriginAirportID.csv",
+    "by_Reporting_Airline.csv",
+    "by_period.csv"
+  ],
+  "full_24_month_aggregates": "passed",
+  "full_rows": 13708649,
+  "delayed": 2836664,
+  "offline_chromium": [
+    "11 charts",
+    "year 2023",
+    "empty route",
+    "reset"
+  ]
+}
