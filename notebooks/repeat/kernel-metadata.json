@@ -1,0 +1,15 @@
+{
+  "id": "grobikso/team13-reproduction",
+  "title": "Team13 Reproduction",
+  "code_file": "repeat.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "grobikso/flight-delay-team-13-flights"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

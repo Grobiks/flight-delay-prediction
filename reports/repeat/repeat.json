@@ -1,0 +1,45 @@
+{
+  "snapshot": "27f1b423130f424a8b32574836d9169b",
+  "threshold": 0.2,
+  "trees": 38,
+  "fit_s": 137.95742824900003,
+  "validation_ap": 0.3294999217880685,
+  "scores": {
+    "ap": 0.3324488163961033,
+    "roc_auc": 0.6630517798936263,
+    "precision": 0.29273049971154236,
+    "recall": 0.5679498202672393,
+    "f1": 0.38633678693154816
+  },
+  "delta": {
+    "ap": -2.1344358530628327e-07,
+    "roc_auc": -4.1689508478715e-07,
+    "precision": 3.407480753114811e-07,
+    "recall": -1.4258846544601411e-06,
+    "f1": -3.3130827914451544e-08
+  },
+  "matrix": [
+    [
+      1898092,
+      962371
+    ],
+    [
+      303005,
+      398314
+    ]
+  ],
+  "example": {
+    "departure_hour": 16.0,
+    "month": 7.0,
+    "day_of_week": 5.0,
+    "is_weekend": 0.0,
+    "season": "summer",
+    "route": "11298->13377",
+    "Reporting_Airline": "MQ",
+    "OriginAirportID": "11298",
+    "DestAirportID": "13377",
+    "Distance": 293.0,
+    "CRSElapsedTime": 78.0
+  },
+  "probability": 0.23057905610456483
+}
