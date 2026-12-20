@@ -1,0 +1,4 @@
+{"stage": "prepare", "start_utc": "2026-12-19T23:48:49Z", "status": "ok", "seconds": 113.613}
+{"stage": "baseline", "start_utc": "2026-12-19T23:50:42Z", "status": "ok", "seconds": 170.808}
+{"stage": "boost", "start_utc": "2026-12-19T23:53:33Z", "status": "ok", "seconds": 433.684}
+{"stage": "evaluate", "start_utc": "2026-12-20T00:00:47Z", "status": "ok", "seconds": 10.194}

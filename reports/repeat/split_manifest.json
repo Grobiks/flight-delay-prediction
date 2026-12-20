@@ -1,0 +1,49 @@
+{
+  "snapshot": "27f1b423130f424a8b32574836d9169b",
+  "version": 1,
+  "features": [
+    "departure_hour",
+    "month",
+    "day_of_week",
+    "is_weekend",
+    "season",
+    "route",
+    "Reporting_Airline",
+    "OriginAirportID",
+    "DestAirportID",
+    "Distance",
+    "CRSElapsedTime"
+  ],
+  "stats": {
+    "train": {
+      "split": "train",
+      "min_date": "2023-01-01",
+      "max_date": "2023-12-31",
+      "total_flights": 6743402,
+      "delayed_flights": 1386698,
+      "on_time_flights": 5356704,
+      "delay_rate": 0.20563774783113925
+    },
+    "validation": {
+      "split": "validation",
+      "min_date": "2024-01-01",
+      "max_date": "2024-06-30",
+      "total_flights": 3403465,
+      "delayed_flights": 748647,
+      "on_time_flights": 2654818,
+      "delay_rate": 0.21996612276018704
+    },
+    "test": {
+      "split": "test",
+      "min_date": "2024-07-01",
+      "max_date": "2024-12-31",
+      "total_flights": 3561782,
+      "delayed_flights": 701319,
+      "on_time_flights": 2860463,
+      "delay_rate": 0.1969011579035438
+    }
+  },
+  "spark": "3.5.5",
+  "elapsed_s": 64.67632877699998,
+  "source_commit": "e2d3a4c6775adc946a9c136a94e600a449aa5433"
+}
