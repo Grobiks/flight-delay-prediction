@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="920" viewBox="0 0 800 920" role="img" aria-labelledby="title"><title id="title">Прогноз задержек рейсов. От архивов BTS до проверки CatBoost</title><rect width="800" height="920" rx="18" fill="#f3f7fa"/>
+<text x="36" y="37" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#06665e">01   Подготовка данных</text>
+<text x="764" y="37" text-anchor="end" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Kaggle  /  один узел  /  2 потока CPU</text>
+<rect x="36" y="55" width="351" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="211.5" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">BTS · 24 архива</text>
+<text x="211.5" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Январь 2023 – декабрь 2024</text>
+<rect x="413" y="55" width="351" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="588.5" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">Резервная копия в Kaggle</text>
+<text x="588.5" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">При сбое загрузки с BTS</text>
+<path d="M212 123v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<path d="M588 123v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="143" width="728" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="400.0" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">PySpark 3.5.5 · проверка и очистка CSV</text>
+<text x="400.0" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Проверяем SHA256 и схему. Исключаем отмены, перенаправления и некорректные записи.</text>
+<path d="M400 211v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="231" width="728" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="400.0" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">Parquet · сжатие Snappy · 24 раздела по году и месяцу</text>
+<text x="400.0" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Читаем файлы повторно и сверяем строки. В Kaggle Output остаются журнал и манифест.</text>
+<path d="M400 299v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="319" width="728" height="67" rx="10" stroke="#afc7d4" fill="#d9f3ed"/>
+<text x="400.0" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#075c55">Kaggle Dataset · версия 1</text>
+<text x="400.0" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Публикуем вручную. В 83,23 МБ хранятся 13 708 649 рейсов.</text>
+<text x="36" y="426" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#06665e">02   Обучение и проверка</text>
+<text x="764" y="426" text-anchor="end" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Разбиение по дате рейса</text>
+<rect x="36" y="444" width="728" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="400.0" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">Spark SQL · 11 признаков из расписания</text>
+<text x="400.0" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Обучение на 6 743 402 рейсах за 2023 год. Фактическое время в признаки не входит.</text>
+<path d="M212 512v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<path d="M588 512v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="532" width="351" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="211.5" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">CPU · базовые модели</text>
+<text x="211.5" y="581" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Константа и логистическая регрессия</text>
+<rect x="413" y="532" width="351" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="588.5" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">GPU · CatBoost</text>
+<text x="588.5" y="581" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Три конфигурации деревьев</text>
+<path d="M212 600v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<path d="M588 600v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="620" width="728" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="400.0" y="646" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">Январь – июнь 2024 · валидация</text>
+<text x="400.0" y="669" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Выбираем модель по средней точности (AP). По максимуму F1 фиксируем порог 0,20.</text>
+<path d="M400 688v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="708" width="728" height="67" rx="10" stroke="#afc7d4" fill="#ffffff"/>
+<text x="400.0" y="734" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#14364d">Июль – декабрь 2024 · тест</text>
+<text x="400.0" y="757" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">На 3 561 782 рейсах считаем метрики и ошибки по месяцам, перевозчикам и аэропортам.</text>
+<path d="M400 776v17m-5 -5l5 5 5 -5" fill="none" stroke="#47798b" stroke-width="2"/>
+<rect x="36" y="796" width="728" height="67" rx="10" stroke="#afc7d4" fill="#d9f3ed"/>
+<text x="400.0" y="822" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#075c55">Автономный HTML и карточка модели</text>
+<text x="400.0" y="845" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Показываем риск задержки до вылета и объясняем последствия ошибочных предупреждений.</text>
+<text x="400" y="896" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#34566b">Задержкой считаем прибытие на 15 минут позже расписания или более.</text>
+</svg>
